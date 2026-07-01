@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6k0012/t/v1/juan/0
+seq: 0
+front:
+  text: 四分尼戒本并序西太原寺沙門懷素集夫戒者迺是定慧之宏基聖賢之妙趾窮八正之道盡七覺之源然既樹五制之良規傳須獲實揚六和之清訓學者知詮竊尋流行總有四本據其理雖復同會其文則有異致使弘揚失於宗敘修奉乖於行儀虧鹿野之微言紊龍城之要旨故今詳撿律本參驗戒心依於正文錄之如左庶使順菩提之沙業成實相之嘉謀作六趣之舟航為三乘之軌躅者也
+  hash: sha256:53ccc9ef08612ebe830f4a21aca29f89b539354d1c9ac1cf314dd5254d6aa5b6
+  markers:
+  - {type: 序, offset: 0, content: 序, id: KR6k0012_T_000-mulu-1, level: '1'}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 四分比丘尼戒本
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T22/T22n1431.xml
+    old_id: T22n1431
+hash: sha256:fd3d1e4b8b6f63051d8a61727d2418b06f734836744d2c56fe23d05029d3ce47

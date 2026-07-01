@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR6k0012/T/v1
+canonical_location: https://kanripo.org/bkk/KR6k0012/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 四分比丘尼戒本
+  identifiers:
+    krp: KR6k0012
+    cbeta: T22n1431
+    cbeta_old_id: T22n1431
+    authorityid: CA0002781
+    json_key: T1431
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T22/T22n1431.xml
+    old_id: T22n1431
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0012_000-T.yaml, hash: 'sha256:fd3d1e4b8b6f63051d8a61727d2418b06f734836744d2c56fe23d05029d3ce47'}
+  - {seq: 1, filename: KR6k0012_001-T.yaml, hash: 'sha256:8a590980371fb73e6729d4c45f0e04daba91e6a7f2743f246269cdd9aaab5f92'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0012_000-T.markers.yaml, hash: 'sha256:7a9f5dcb9208d10174828b17b81207eae32660a3dc6b36767728d154da9bc67e'}
+  - {seq: 1, role: markers, filename: assets/KR6k0012_001-T.markers.yaml, hash: 'sha256:d75d494ae72a679237e19d2e6099094bb0693c7bb09d92fa710cdec91c24dcc5'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6k0012_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0012_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 11539
+  label: 四分比丘尼戒本
+  type: juan
+  level: 1
+hash: sha256:17a6eb3ed851c3ccda628c4e40f2a100edee9ba2ee2ec4a33b82b93dcaec4cdc
