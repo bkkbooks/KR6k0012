@@ -39,11 +39,11 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6k0012_000.yaml, hash: 'sha256:96eb94173acfc8bb45f5876a5623839bbb1358bbc69ae92f6cde6c2528e02d99'}
-  - {seq: 1, filename: KR6k0012_001.yaml, hash: 'sha256:66d5e37e6b65ce6e0125580f87b84a4318d37db1cc5d4d94d51d0c407035c990'}
+  - {seq: 0, filename: KR6k0012_000.yaml, hash: 'sha256:fd3d1e4b8b6f63051d8a61727d2418b06f734836744d2c56fe23d05029d3ce47'}
+  - {seq: 1, filename: KR6k0012_001.yaml, hash: 'sha256:8a590980371fb73e6729d4c45f0e04daba91e6a7f2743f246269cdd9aaab5f92'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6k0012_000.markers.yaml, hash: 'sha256:d42728429c67949ee251a0da88d851d9432e58ba332d0d26c663d7017b0417b5'}
-  - {seq: 1, role: markers, filename: assets/KR6k0012_001.markers.yaml, hash: 'sha256:75f96bb23b709dcf4ab6e403619ec42bf329076628257fd7b31a6a183da9c039'}
+  - {seq: 0, role: markers, filename: assets/KR6k0012_000.markers.yaml, hash: 'sha256:2b2f4e9383c175a94ed8dc862033dc0d13a6e9c678117d05264f1a3f91cdd59d'}
+  - {seq: 1, role: markers, filename: assets/KR6k0012_001.markers.yaml, hash: 'sha256:f14cdaf19be0e709c21013d3312255c0a93770012024bce7acdb2c4eb091dc1a'}
 table_of_contents:
 - ref:
     seq: 0
@@ -65,7 +65,4 @@ table_of_contents:
   label: 四分比丘尼戒本
   type: juan
   level: 1
-hash: sha256:7b73804d4605c3c19e359a99d65f3b46796fae7983595001fe2fc6a89bb4b2bd
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:6b640e6eb010f494deb3eec294a33c478910a3e2e82813792f460031110d76ac
