@@ -39,17 +39,17 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6k0012_000.yaml, hash: 'sha256:96eb94173acfc8bb45f5876a5623839bbb1358bbc69ae92f6cde6c2528e02d99'}
+  - {seq: 0, filename: KR6k0012_000.yaml, hash: 'sha256:f0808aa1cc842d70746bbf9b367c35046243fd47f21e4ebcc720ec88c61693fb'}
   - {seq: 1, filename: KR6k0012_001.yaml, hash: 'sha256:30fa12620ef811e5a6116e560ad3abf96ee717838dee4ab6f25f07aceed4b84f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6k0012_000.markers.yaml, hash: 'sha256:2e0776fe2a89a9c79f7d2b65dd0b0ab7b519a841e1f41d8b0d718671d049da19'}
+  - {seq: 0, role: markers, filename: assets/KR6k0012_000.markers.yaml, hash: 'sha256:439265308782ca4d1fb4a01a1069d724bf258f428565717b9a7e3c31bb21f914'}
   - {seq: 1, role: markers, filename: assets/KR6k0012_001.markers.yaml, hash: 'sha256:4c438dfc9dcfb683db2a99a0544a87fed6f9126f337a770a541dc2a2303d16a3'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6k0012_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -65,7 +65,7 @@ table_of_contents:
   label: 四分比丘尼戒本
   type: juan
   level: 1
-hash: sha256:71e84636c91c86a416b088ff295a69bae0c76b85af2e8608d31c271480e0ccaf
+hash: sha256:93cdf12d214dadc9aa77ff42ff32ddfd8bd7f24aef9c19ec4a4cc880bd943ed9
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
